@@ -4,7 +4,7 @@ Results:
 - Compression results of each predictors varies
 - Planar prediction seem to always give postive results under planar light conditions
 - Adaptive (choosing best predictor per 8x8 block) is the best choice (at least in planar light conditions)
-- Planar is not always dominant (see test image 4) , like in function drwawings or other kinds of drawing (without external light)
+- Planar is not always dominant (see test image 4) , like in function drawings or other kinds of drawing (without external light)
   
 ### Test image 1
 <img width="952" height="542" alt="image" src="https://github.com/user-attachments/assets/86915467-61a7-4941-b1f3-e1a24eb36934" />
