@@ -1,5 +1,5 @@
 
-## JPEG prediction under planar light condtion
+## JPEG prediction using light assumed light properties (mostly planar light)
 Results:
 - Compression results of each predictors varies
 - Planar prediction seem to always give postive results under planar light conditions
