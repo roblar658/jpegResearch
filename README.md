@@ -4,7 +4,8 @@ Results:
 - Compression results of each predictors varies
 - Planar prediction seem to always give postive results under planar light conditions
 - Adaptive (choosing best predictor per 8x8 block) is the best choice (at least in planar light conditions)
-
+- Planar is not always dominant (see test image 4) , like in graphs or some handmade drawing.
+  
 ### Test image 1
 <img width="952" height="542" alt="image" src="https://github.com/user-attachments/assets/86915467-61a7-4941-b1f3-e1a24eb36934" />
 
@@ -35,3 +36,10 @@ Results:
 
 <img width="946" height="557" alt="image" src="https://github.com/user-attachments/assets/4bd7a0c5-6855-4d4d-bb37-c28109331b23" />
 <img width="950" height="535" alt="image" src="https://github.com/user-attachments/assets/36f3f38e-e6a7-4e9a-b660-14b0f255c20d" />
+
+### Test image 4
+
+<img width="941" height="518" alt="image" src="https://github.com/user-attachments/assets/326c6147-3de6-4fd1-bc51-ec85aaa5d9ba" />
+
+<img width="959" height="534" alt="image" src="https://github.com/user-attachments/assets/70deaa52-0ef8-4cf8-9209-8ae865d27ce1" />
+
