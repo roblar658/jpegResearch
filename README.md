@@ -13,8 +13,13 @@ Results:
 
 ### Test image 2
 
-<img width="953" height="503" alt="image" src="https://github.com/user-attachments/assets/4ae8546f-711a-4434-820f-ad1491a5d5f2" />
-<img width="947" height="512" alt="image" src="https://github.com/user-attachments/assets/1f27b13e-007c-48fc-abbb-0726bfa06597" />
+<img width="949" height="531" alt="image" src="https://github.com/user-attachments/assets/b825b46a-e4cb-47c9-ac43-fd093309acc0" />
+<img width="945" height="530" alt="image" src="https://github.com/user-attachments/assets/d7f0c7da-731f-43b9-879f-ceadf5f46bea" />
+<img width="945" height="541" alt="image" src="https://github.com/user-attachments/assets/d28cd82d-4fb3-404a-a9fc-453c85d71a03" />
+<img width="950" height="535" alt="image" src="https://github.com/user-attachments/assets/4eb33937-81a3-41e8-92c9-3aab3e44b8ea" />
+<img width="935" height="530" alt="image" src="https://github.com/user-attachments/assets/6644548b-27d2-49fc-a6c8-3cd18ddcbb59" />
+
+
 
 ### Test image 3
 
