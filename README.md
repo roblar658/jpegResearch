@@ -6,6 +6,7 @@ Results:
 - Adaptive (choosing best predictor per 8x8 block) is the best choice (at least in planar light conditions)
 
 ### Test image 1
+<img width="952" height="542" alt="image" src="https://github.com/user-attachments/assets/86915467-61a7-4941-b1f3-e1a24eb36934" />
 
 <img width="950" height="532" alt="image" src="https://github.com/user-attachments/assets/cb4f9eba-1060-45dd-86c0-b540cbb3ca9d" />
 
